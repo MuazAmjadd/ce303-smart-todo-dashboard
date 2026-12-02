@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Week 1: Modular skeleton, API/voice prototype, verified 5th-sem timetable, and messy CSV benchmark"
+git branch -M main
+git remote add origin https://github.com/MuazAmjadd/ce303-smart-todo-dashboard.git
+git push -u origin main
