@@ -1,0 +1,117 @@
+{
+  "semester": "5th Semester (Fall 2026)",
+  "room": "Room #21",
+  "department": "Department of Electronic Engineering, IUB",
+  "schedule": {
+    "Monday": [
+      {
+        "start": "08:30",
+        "end": "10:00",
+        "code": "DSP-LEC",
+        "title": "Digital Signal Processing",
+        "type": "Lecture"
+      },
+      {
+        "start": "10:00",
+        "end": "11:30",
+        "code": "LCS-LEC",
+        "title": "Linear Control Systems",
+        "type": "Lecture"
+      },
+      {
+        "start": "14:00",
+        "end": "16:00",
+        "code": "CE303-LAB",
+        "title": "Computer Programming in Python Lab (Engr. Rameez Bukhari)",
+        "type": "University Lab"
+      }
+    ],
+    "Tuesday": [
+      {
+        "start": "08:30",
+        "end": "10:00",
+        "code": "DSP-LEC",
+        "title": "Digital Signal Processing",
+        "type": "Lecture"
+      },
+      {
+        "start": "10:00",
+        "end": "11:30",
+        "code": "LCS-LEC",
+        "title": "Linear Control Systems",
+        "type": "Lecture"
+      },
+      {
+        "start": "12:00",
+        "end": "13:00",
+        "code": "EMT-LEC",
+        "title": "Electromagnetic Field Theory",
+        "type": "Lecture"
+      },
+      {
+        "start": "14:00",
+        "end": "16:00",
+        "code": "DSP-LAB",
+        "title": "Digital Signal Processing Lab (Dr. Talha Gohar)",
+        "type": "University Lab"
+      }
+    ],
+    "Wednesday": [
+      {
+        "start": "08:30",
+        "end": "10:00",
+        "code": "DLD-LEC",
+        "title": "Digital Logic Design",
+        "type": "Lecture"
+      },
+      {
+        "start": "11:00",
+        "end": "13:00",
+        "code": "CE303-LEC",
+        "title": "Computer Programming in Python",
+        "type": "Lecture"
+      },
+      {
+        "start": "14:00",
+        "end": "16:00",
+        "code": "DLD-LAB",
+        "title": "Digital Logic Design Lab (Engr. Shahryar Qamar)",
+        "type": "University Lab"
+      }
+    ],
+    "Thursday": [
+      {
+        "start": "08:30",
+        "end": "10:00",
+        "code": "DLD-LEC",
+        "title": "Digital Logic Design",
+        "type": "Lecture"
+      },
+      {
+        "start": "12:00",
+        "end": "13:00",
+        "code": "EMT-LEC",
+        "title": "Electromagnetic Field Theory",
+        "type": "Lecture"
+      },
+      {
+        "start": "14:00",
+        "end": "16:00",
+        "code": "LCS-LAB",
+        "title": "Linear Control Systems Lab (Dr. Talha Gohar)",
+        "type": "University Lab"
+      }
+    ],
+    "Friday": [
+      {
+        "start": "08:30",
+        "end": "13:00",
+        "code": "SEM-ACT",
+        "title": "Seminars / Co-Curricular Activities",
+        "type": "Lecture"
+      }
+    ],
+    "Saturday": [],
+    "Sunday": []
+  }
+}

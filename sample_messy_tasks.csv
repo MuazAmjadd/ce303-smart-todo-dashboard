@@ -1,0 +1,351 @@
+task_id,title,category,date,start_time,end_time,priority,completed
+DLD-LEC-01,Digital Logic Design Lecture,Lecture,2026-11-27,16:00,17:30,High,Yes
+DLD-LAB-04,FPGA Bitstream Test,University Lab,2026-11-05,18:00,20:00,Critical,True
+DLD-LEC-01,Sequential Counter Lab,Lecture,2026/13/45,06:30,08:30,Critical,1
+CE303-LAB-01,Streamlit Prototype,University Lab,2026/13/45,6.30,25:99,Low,0
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-11-28,16:30,18:30,Critical,False
+CE303-LAB-02,Python Lecture Review,University Lab,2026-10-06,18:00,20:00,Medium,
+DSP-LAB-01,FFT Spectrum Analysis,University Lab,2026-10-24,10:00,11:30,Critical,No
+CE303-LAB-02,Python Lecture Review,University Lab,2026-11-10,,14:30,High,0
+DSP-LAB-03,FIR Filter Design,University Lab,2026-10-04,13:30,14:30,Low,
+LCS-LAB-04,State-Space Lecture,University Lab,2026-10-30,16:00,17:00,Critical,False
+LCS-LAB,Problem Set Review,Study Block,2026-11-25,07:00,09:00,Low,False
+12345,Past Paper Practice,Study Block,2026-11-15,18:00,20:00,99,False
+STUDY-GEN-01,Midterm Revision Sprint,Study Block,2026-11-03,16:00,18:00,High,True
+PRAYER-ANCHOR,Fajr Prayer,Prayer,2026-10-23,08:30,09:30,HIGH!,Yes
+DSP-LAB-04,FFT Spectrum Analysis,University Lab,2026-10-12,17:00,19:00,Medium,
+EMT-LEC-02,Wave Propagation Lecture,Lecture,2026-11-30,19:30,21:30,Critical,False
+DLD-LAB-04,Sequential Counter Lab,University Lab,2026-11-16,11:00,13:00,Medium,True
+DLD-LEC-01,Sequential Counter Lab,Lecture,2026-10-11,17:00,18:30,Medium,False
+DSP#03,Problem Set Review,Study Block,2026-10-18,21:30,22:30,Medium,Yes
+PRAYER-ANCHOR,Maghrib Prayer,Prayer,2026-11-27,16:30,18:00,Low,
+CE303-LAB-01,Streamlit Prototype,University Lab,2026-11-29,17:30 PM,25:99,Medium,
+LCS-LAB-03,Linear Control Lab Report,University Lab,2026-10-22,17:30,19:00,Low,
+DLD-LAB-04,Sequential Counter Lab,University Lab,2026-10-26,15:30,17:00,Critical,1
+LCS-LAB,Problem Set Review,Study Block,2026-11-18,06:30,08:30,none,1
+LCS-LAB-02,PID Controller Tuning,University Lab,2026-10-13,16:30,17:30,Low,
+DLD-LAB-03,FPGA Bitstream Test,University Lab,2026-10-14,13:30,15:00,High,True
+RND-FPGA-02,Flight Controller PID Test,Drone/FPGA R&D,2026-11-16,05:30,07:00,Low,1
+EMT-LEC-02,Wave Propagation Lecture,Lecture,2026-11-19,,10:00,Medium,No
+RND-DRONE-01,AXI Stream Bus Debug,Drone/FPGA R&D,2026-10-05,15:00,16:00,Medium,Yes
+DLD-LAB-04,FPGA Bitstream Test,University Lab,2026-11-05,18:00,20:00,Critical,True
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-10-03,16:00,17:30,Medium,True
+DLD-LEC-01,FPGA Bitstream Test,Lecture,2026-10-16,09:00,10:30,Low,Yes
+DLD-LEC-01,FPGA Bitstream Test,Lecture,2026-10-16,09:30,11:00,Low,
+PRAYER-ANCHOR,Isha Prayer,Prayer,2026-10-09,06:30,08:00,High,0
+,Problem Set Review,Study Block,2026-11-10,05:00,06:30,Critical,1
+DSP-LAB-04,DSP Lecture Notes,University Lab,2026-10-18,12:00,14:00,Medium,Yes
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-11-24,17:30 PM,25:99,Low,Yes
+DLD-LAB-04,Sequential Counter Lab,University Lab,2026-10-02,17:30,19:00,High,
+INVALID-999,Weekly Backlog Clearance,Study Block,2026-10-20,11:30,13:00,Critical,True
+EMT-LEC-01,Vector Calculus & Fields,Lecture,2026-11-05,17:00,18:00,Critical,No
+DSP-LEC-01,FIR Filter Design,Lecture,2026-10-22,09:30,11:00,Critical,False
+EMT-LEC-02,Maxwell Equations Problem Set,Lecture,2026-10-30,13:30,15:30,99,True
+LCS-LAB-01,PID Controller Tuning,University Lab,2026-10-29,15:30,17:30,,1
+DLD-LAB-02,Sequential Counter Lab,University Lab,2026-10-11,13:00,15:00,Low,
+DSP-LAB-03,FIR Filter Design,University Lab,2026-10-06,16:30,18:30,HIGH!,0
+ce303_lab4,Problem Set Review,Study Block,2026-10-17,12:00,14:00,Critical,False
+DSP-LAB-01,FFT Spectrum Analysis,University Lab,2026-10-04,9.30,25:99,High,1
+DSP-LAB-02,Z-Transform Assignment,University Lab,2026-11-28,17:0 PM,25:99,Medium,Yes
+LCS-LEC-01,PID Controller Tuning,Lecture,2026-11-01,09:30,10:30,Critical,True
+DLD-LAB-03,FPGA Bitstream Test,University Lab,2026-10-29,07:00,08:00,High,No
+LCS-LAB-02,State-Space Lecture,University Lab,2026-11-18,16:00,18:00,Medium,True
+LCS-LEC-01,Linear Control Lab Report,Lecture,2026-11-06,7.0,25:99,Medium,
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-10-30,19:30,21:30,Low,False
+CE303-LEC-01,Python Regex & Pandas Lab,Lecture,2026-10-23,14:30,16:00,High,True
+12345,Midterm Revision Sprint,Study Block,2026-10-03,05:00,06:00,Critical,Yes
+DSP-LAB-01,Z-Transform Assignment,University Lab,2026-11-15,13:30,15:00,99,No
+LCS-LAB,Past Paper Practice,Study Block,2026-11-11,,07:00,Medium,
+RND-FPGA-02,AXI Stream Bus Debug,Drone/FPGA R&D,2026-11-30,19:30,21:30,HIGH!,
+DLD-LAB-03,Sequential Counter Lab,University Lab,2026-11-06,18:00,19:30,Critical,0
+PRAYER-ANCHOR,Asr Prayer,Prayer,2026-11-22,21:00,23:00,Critical,1
+DLD-LAB-04,Verilog Mux Simulation,University Lab,2026-10-26,11:00,12:00,Low,False
+RND-FPGA-02,FPGA UART Verilog Module,Drone/FPGA R&D,2026-10-24,15:30,17:30,High,0
+EMT_lec,Problem Set Review,Study Block,2026-10-08,14:30,16:00,Critical,No
+DLD-LAB-04,FPGA Bitstream Test,University Lab,2026-11-24,19:00,21:00,Critical,No
+CE303-LAB-04,Python Lecture Review,University Lab,2026-10-11,05:00,06:30,High,Yes
+DSP-LEC-01,Z-Transform Assignment,Lecture,2026-10-30,18:00,20:00,High,
+DLD-LAB-03,Sequential Counter Lab,University Lab,2026-10-31,15:30,16:30,Medium,False
+DLD-LAB-04,FPGA Bitstream Test,University Lab,2026-11-24,19:00,21:00,Critical,No
+CE303-LAB-03,NumPy Analytics Script,University Lab,2026-10-28,14:30,15:30,Low,Yes
+DLD-LAB-04,Sequential Counter Lab,University Lab,2026-11-12,16:30,17:30,Critical,1
+12345,Problem Set Review,Study Block,2026/13/45,15:0 PM,25:99,Medium,No
+PRAYER-ANCHOR,Maghrib Prayer,Prayer,2026-11-27,10:00,11:30,99,1
+DSP-LEC-01,FFT Spectrum Analysis,Lecture,2026-10-18,09:00,11:00,Low,
+DLD-LEC-01,Verilog Mux Simulation,Lecture,2026-10-04,15:00,16:00,Medium,False
+LCS-LAB-04,Linear Control Lab Report,University Lab,2026-11-12,06:30,07:30,Low,Yes
+EMT_lec,Weekly Backlog Clearance,Study Block,2026-10-13,12:00,14:00,Critical,0
+RND-FPGA-02,Flight Controller PID Test,Drone/FPGA R&D,2026-11-17,17:30,18:30,Medium,1
+CE303-LAB-03,Python Lecture Review,University Lab,2026-10-30,06:30,08:30,Medium,Yes
+CE303-LEC-01,NumPy Analytics Script,Lecture,2026-10-21,17:30,18:30,Medium,1
+CE303-LAB-04,Python Lecture Review,University Lab,2026-11-17,08:30,10:00,High,1
+,Weekly Backlog Clearance,Study Block,2026-11-15,08:00,09:00,Low,Yes
+DLD-LAB-04,Digital Logic Design Lecture,University Lab,2026-10-02,16:30,18:30,Medium,1
+DLD-LEC-01,Sequential Counter Lab,Lecture,2026-10-03,08:00,09:00,Critical,Yes
+STUDY-GEN-01,Midterm Revision Sprint,Study Block,2026-11-26,10:00,12:00,High,Yes
+DSP-LAB-04,FIR Filter Design,University Lab,2026-11-12,10:30,12:00,Low,False
+DSP-LEC-01,FFT Spectrum Analysis,Lecture,2026-11-30,11:30,13:30,High,False
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-10-03,19:30,20:30,Low,1
+LCS-LAB,Past Paper Practice,Study Block,2026-10-29,13:00,14:00,Medium,
+LCS-LAB-03,PID Controller Tuning,University Lab,2026-10-07,09:00,10:00,High,
+DLD-LAB-04,Digital Logic Design Lecture,University Lab,2026-11-10,18:30,19:30,Medium,No
+DLD-LAB-03,Digital Logic Design Lecture,University Lab,2026-11-22,15:00,16:30,High,0
+CE303-LAB-03,Python Lecture Review,University Lab,2026-11-21,08:00,10:00,High,True
+EMT-LEC-01,Wave Propagation Lecture,Lecture,2026-11-24,11:30,12:30,Low,1
+DSP-LEC-01,FFT Spectrum Analysis,Lecture,2026-11-12,14:00,15:00,Low,True
+DLD-LEC-01,Sequential Counter Lab,Lecture,2026-11-12,,22:30,,0
+DSP-LAB-01,DSP Lecture Notes,University Lab,2026-10-25,17:30 PM,25:99,High,No
+LCS-LAB-01,State-Space Lecture,University Lab,2026-10-10,13:30,15:00,Critical,True
+,Weekly Backlog Clearance,Study Block,2026-10-04,10:30,11:30,99,
+PRAYER-ANCHOR,Fajr Prayer,Prayer,2026-10-23,08:30,09:30,HIGH!,Yes
+DLD LAB 02,Past Paper Practice,Study Block,2026-10-06,19:30,20:30,High,True
+DLD-LAB-02,Verilog Mux Simulation,University Lab,2026-10-10,19:00,20:00,High,False
+DSP-LAB-03,Z-Transform Assignment,University Lab,2026-11-28,16:00,18:00,Medium,
+DSP-LAB-02,FFT Spectrum Analysis,University Lab,2026-11-28,16:30,18:00,High,Yes
+LCS-LEC-01,PID Controller Tuning,Lecture,2026-11-01,09:30,10:30,Critical,True
+PRAYER-ANCHOR,Isha Prayer,Prayer,2026-11-12,09:00,10:30,Medium,True
+EMT-LEC-02,Vector Calculus & Fields,Lecture,2026-11-19,18:00,19:00,Medium,Yes
+DSP-LAB-02,FIR Filter Design,University Lab,2026-10-25,08:00,09:30,Low,1
+EMT-LEC-01,Maxwell Equations Problem Set,Lecture,2026-11-12,09:30,10:30,Medium,False
+DLD-LAB-03,Digital Logic Design Lecture,University Lab,2026-11-27,17:00,18:30,Low,
+DSP-LAB-01,Z-Transform Assignment,University Lab,2026-10-30,15:00,17:00,High,0
+EMT-LEC-02,Wave Propagation Lecture,Lecture,2026-10-05,06:30,07:30,Critical,True
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-10-03,19:30,20:30,Low,1
+EMT-LEC-02,Wave Propagation Lecture,Lecture,2026/13/45,13:00,15:00,Low,True
+EMT-LEC-02,Electrostatics Quiz Prep,Lecture,2026-10-04,17:00,18:30,Medium,0
+EMT-LEC-02,Vector Calculus & Fields,Lecture,2026-10-24,7.30,25:99,none,
+LCS-LEC-01,Root Locus Plotter,Lecture,2026-11-29,16:00,18:00,Medium,True
+DLD-LAB-03,FPGA Bitstream Test,University Lab,2026-10-14,13:30,15:00,High,True
+LCS-LEC-01,PID Controller Tuning,Lecture,2026-10-08,06:00,07:00,Critical,1
+RND-FPGA-02,AXI Stream Bus Debug,Drone/FPGA R&D,2026-10-11,20:30 PM,25:99,Critical,True
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-11-11,10:00,12:00,Low,
+CE303-LAB-04,Python Lecture Review,University Lab,2026-11-08,12:30,14:00,Critical,Yes
+LCS-LEC-01,State-Space Lecture,Lecture,2026-10-19,,09:30,Low,0
+DLD-LAB-01,Sequential Counter Lab,University Lab,2026-10-13,19:00,20:30,Medium,
+PRAYER-ANCHOR,Asr Prayer,Prayer,2026-11-15,10:00,11:00,Critical,No
+LCS-LAB-01,State-Space Lecture,University Lab,2026-10-16,10:30,12:30,,Yes
+CE303-LEC-01,Python Lecture Review,Lecture,2026-10-16,18:00,19:00,High,0
+DSP-LAB-01,FIR Filter Design,University Lab,2026-10-21,14:30 PM,25:99,Low,
+LCS-LAB-01,Linear Control Lab Report,University Lab,2026-10-05,,17:00,Critical,No
+DSP-LAB-04,FIR Filter Design,University Lab,2026-11-28,13:30,14:30,High,1
+LCS-LAB-02,Linear Control Lab Report,University Lab,2026-11-20,13:00,14:00,Low,
+INVALID-999,Midterm Revision Sprint,Study Block,2026-11-25,21:00,22:00,Low,
+RND-FPGA-02,AXI Stream Bus Debug,Drone/FPGA R&D,2026-10-14,,14:30,High,1
+LCS-LAB-01,State-Space Lecture,University Lab,2026-11-06,06:00,07:30,Critical,False
+STUDY-GEN-01,Past Paper Practice,Study Block,2026-11-10,06:30,08:00,High,1
+RND-FPGA-02,Flight Controller PID Test,Drone/FPGA R&D,2026-11-25,18:00,20:00,Medium,
+DSP-LAB-01,FIR Filter Design,University Lab,2026-10-25,09:30,11:00,99,True
+LCS-LEC-01,State-Space Lecture,Lecture,2026-10-24,17:30,19:00,Critical,True
+PRAYER-ANCHOR,Maghrib Prayer,Prayer,2026-11-09,05:00,06:00,High,True
+DLD-LAB-03,Sequential Counter Lab,University Lab,2026-11-17,,07:30,Critical,True
+DLD-LAB-02,Verilog Mux Simulation,University Lab,2026-11-10,11:30,12:30,Medium,1
+DSP-LAB-04,FFT Spectrum Analysis,University Lab,2026-10-29,6.30,25:99,High,True
+CE303-LAB-04,Python Lecture Review,University Lab,2026-11-30,09:30,11:30,Low,1
+DLD-LAB-03,Digital Logic Design Lecture,University Lab,2026-10-22,5.0,25:99,Critical,False
+INVALID-999,Problem Set Review,Study Block,2026-10-05,07:00,08:30,High,0
+RND-DRONE-01,Drone ESC Calibration,Drone/FPGA R&D,2026-10-11,20:30,21:30,Low,1
+RND-FPGA-02,Drone ESC Calibration,Drone/FPGA R&D,2026-11-05,,09:30,Critical,0
+EMT-LEC-02,Wave Propagation Lecture,Lecture,2026-11-12,16:30,18:30,High,Yes
+RND-DRONE-01,Flight Controller PID Test,Drone/FPGA R&D,2026-11-13,09:00,11:00,Low,0
+DSP-LAB-02,DSP Lecture Notes,University Lab,2026-11-26,,10:00,Medium,0
+CE303-LAB-04,Python Regex & Pandas Lab,University Lab,2026-11-04,,14:30,High,False
+DSP-LEC-01,FFT Spectrum Analysis,Lecture,2026-10-30,11.30,25:99,Critical,False
+DSP-LAB-04,DSP Lecture Notes,University Lab,2026-10-09,21:00,22:30,Medium,No
+DLD-LAB-01,Digital Logic Design Lecture,University Lab,2026-10-29,,08:30,Medium,
+CE303-LAB-01,Python Lecture Review,University Lab,2026-10-27,21:30,23:30,Critical,0
+DLD-LEC-01,Verilog Mux Simulation,Lecture,2026-11-25,14:30,16:00,Low,0
+DLD-LEC-01,FPGA Bitstream Test,Lecture,2026-11-02,10:00,11:30,High,No
+DSP-LAB-04,FFT Spectrum Analysis,University Lab,2026-11-03,21:00,22:30,Critical,True
+DSP-LAB-02,DSP Lecture Notes,University Lab,2026-10-02,17:30,18:30,Medium,1
+CE303-LEC-01,NumPy Analytics Script,Lecture,2026-11-06,17:30,19:00,Medium,
+CE303-LAB-04,NumPy Analytics Script,University Lab,2026-11-26,17:30,19:00,Critical,1
+DSP-LAB-04,Z-Transform Assignment,University Lab,2026-10-09,21:30,22:30,High,
+PRAYER-ANCHOR,Fajr Prayer,Prayer,2026-10-02,08:00,10:00,Medium,1
+12345,Weekly Backlog Clearance,Study Block,2026-10-28,09:30,11:00,Low,
+LCS-LAB-01,PID Controller Tuning,University Lab,2026-10-29,15:30,17:30,,1
+DLD-LAB-04,Sequential Counter Lab,University Lab,2026-10-29,06:30,07:30,Low,Yes
+DLD-LAB-01,Digital Logic Design Lecture,University Lab,2026-10-10,16:30,18:30,Critical,
+DLD-LAB-01,FPGA Bitstream Test,University Lab,2026-10-06,12:30,14:30,Low,No
+ce303_lab4,Weekly Backlog Clearance,Study Block,2026-10-01,17:30,18:30,Medium,1
+PRAYER-ANCHOR,Isha Prayer,Prayer,2026-10-03,07:30,09:00,Low,Yes
+CE303-LAB-04,Streamlit Prototype,University Lab,2026-10-28,19:30,21:00,Medium,No
+CE303-LAB-04,Python Lecture Review,University Lab,2026-10-15,21:30,22:30,Medium,
+DSP-LEC-01,Z-Transform Assignment,Lecture,2026/13/45,16:30,17:30,High,False
+LCS-LAB-04,Linear Control Lab Report,University Lab,2026-11-27,06:00,07:00,Critical,True
+LCS-LAB-03,Root Locus Plotter,University Lab,2026-11-21,20:30,21:30,Low,Yes
+LCS-LAB-01,State-Space Lecture,University Lab,2026-11-19,06:30,07:30,Low,True
+PRAYER-ANCHOR,Isha Prayer,Prayer,2026-10-26,18:00,19:30,Low,Yes
+PRAYER-ANCHOR,Fajr Prayer,Prayer,2026-10-25,16:30,18:30,Critical,Yes
+LCS-LAB-03,Root Locus Plotter,University Lab,2026-10-27,12:30,14:30,Low,
+CE303-LAB-01,Streamlit Prototype,University Lab,2026-10-13,19:00,21:00,Low,
+DSP-LAB-01,FFT Spectrum Analysis,University Lab,2026-10-04,9.30,25:99,High,1
+,Weekly Backlog Clearance,Study Block,2026-10-05,15:00,16:00,High,
+DLD-LAB-01,Verilog Mux Simulation,University Lab,2026-10-25,15:30,17:00,Medium,Yes
+LCS-LEC-01,State-Space Lecture,Lecture,2026-11-22,15:00,16:30,High,False
+CE303-LEC-01,Python Regex & Pandas Lab,Lecture,2026-10-12,11:00,12:00,High,No
+EMT_lec,Midterm Revision Sprint,Study Block,2026-10-22,09:00,10:00,Low,1
+DSP-LEC-01,DSP Lecture Notes,Lecture,2026-11-25,06:00,08:00,Medium,1
+INVALID-999,Midterm Revision Sprint,Study Block,2026-10-01,5.0,25:99,Low,1
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-10-23,13:00,15:00,Critical,1
+STUDY-GEN-01,Problem Set Review,Study Block,2026-10-13,09:00,10:00,Low,
+DSP-LAB-03,Z-Transform Assignment,University Lab,2026-10-29,07:00,08:00,High,False
+CE303-LAB-02,Python Regex & Pandas Lab,University Lab,2026-10-28,07:30,09:30,Critical,
+LCS-LAB-02,State-Space Lecture,University Lab,2026-11-18,16:00,18:00,Medium,True
+DSP-LAB-01,DSP Lecture Notes,University Lab,2026-11-27,18:00,19:00,Critical,Yes
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-10-01,16:30,18:00,High,No
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-10-19,,09:00,Medium,0
+DSP-LAB-01,FIR Filter Design,University Lab,2026-10-30,14:30 PM,25:99,High,True
+LCS-LAB-03,State-Space Lecture,University Lab,2026-11-10,09:00,11:00,Critical,True
+LCS-LEC-01,PID Controller Tuning,Lecture,2026-10-05,13:30,15:30,Critical,0
+DSP-LAB-04,FIR Filter Design,University Lab,2026-11-23,07:30,08:30,Critical,True
+RND-FPGA-02,FPGA UART Verilog Module,Drone/FPGA R&D,2026-10-18,08:30,09:30,Critical,False
+PRAYER-ANCHOR,Fajr Prayer,Prayer,2026-10-30,09:00,11:00,Critical,
+DLD-LAB-02,FPGA Bitstream Test,University Lab,2026-11-11,16:00,18:00,Low,No
+STUDY-GEN-01,Weekly Backlog Clearance,Study Block,2026-10-23,09:00,10:00,Medium,Yes
+LCS-LAB,Weekly Backlog Clearance,Study Block,2026-11-26,17:00,19:00,Medium,True
+STUDY-GEN-01,Midterm Revision Sprint,Study Block,2026-11-06,10:30,12:00,Medium,No
+DSP-LEC-01,FIR Filter Design,Lecture,2026-11-13,16:30,18:00,High,1
+DSP-LAB-01,DSP Lecture Notes,University Lab,2026-10-19,15:00,16:30,Medium,No
+DSP-LAB-03,FIR Filter Design,University Lab,2026-10-02,13:00,14:30,Low,
+DLD-LAB-01,Verilog Mux Simulation,University Lab,2026-11-28,05:00,07:00,Critical,False
+DLD-LAB-04,Digital Logic Design Lecture,University Lab,2026-10-16,14:00,15:30,Critical,No
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-11-10,07:30,09:00,Critical,Yes
+DSP-LAB-02,Z-Transform Assignment,University Lab,2026-10-09,18:30,20:30,Low,False
+DSP-LAB-03,FIR Filter Design,University Lab,2026-11-11,19:30,21:30,Critical,True
+CE303-LAB-02,Python Regex & Pandas Lab,University Lab,2026-11-30,06:00,07:30,urgent??,
+LCS-LAB-03,PID Controller Tuning,University Lab,2026-10-25,21:00,22:00,Low,
+DLD-LAB-04,Sequential Counter Lab,University Lab,2026-10-04,15:30 PM,25:99,Medium,True
+CE303-LAB-03,NumPy Analytics Script,University Lab,2026-10-09,10:30,12:30,Critical,False
+DLD-LAB-03,Digital Logic Design Lecture,University Lab,2026-11-20,15:30,17:00,Critical,0
+LCS-LAB-02,PID Controller Tuning,University Lab,2026-11-29,10:00,11:30,High,False
+LCS-LAB-02,State-Space Lecture,University Lab,2026-11-06,19:30 PM,25:99,High,No
+CE303-LEC-01,Python Lecture Review,Lecture,2026-11-09,20:30,22:30,Low,No
+DSP-LAB-03,DSP Lecture Notes,University Lab,2026-11-03,21:0 PM,25:99,Low,False
+STUDY-GEN-01,Problem Set Review,Study Block,2026-11-28,13:00,15:00,Medium,False
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-10-23,16:30,18:00,High,True
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-11-07,,19:00,Low,Yes
+STUDY-GEN-01,Problem Set Review,Study Block,2026-10-30,13:30,14:30,High,Yes
+LCS-LAB-02,State-Space Lecture,University Lab,2026-11-26,15:30,17:00,Critical,0
+INVALID-999,Midterm Revision Sprint,Study Block,2026-10-07,11:30,13:30,Low,0
+,Problem Set Review,Study Block,2026-10-04,17:30,19:30,Critical,No
+DSP-LAB-02,FIR Filter Design,University Lab,2026-10-17,18:30,19:30,Critical,1
+STUDY-GEN-01,Weekly Backlog Clearance,Study Block,2026-10-16,06:00,07:30,Critical,True
+CE303-LAB-03,NumPy Analytics Script,University Lab,2026-10-10,09:00,10:00,Critical,No
+DSP-LAB-03,FIR Filter Design,University Lab,2026-10-09,11:00,13:00,urgent??,1
+DLD-LAB-01,Digital Logic Design Lecture,University Lab,2026-11-08,21:30,23:30,Low,0
+LCS-LEC-01,State-Space Lecture,Lecture,2026-11-18,18:00,19:00,High,Yes
+RND-DRONE-01,Drone ESC Calibration,Drone/FPGA R&D,2026-11-05,14:00,16:00,Medium,
+DLD-LAB-01,FPGA Bitstream Test,University Lab,2026-10-11,18:0 PM,25:99,High,0
+LCS-LAB,Problem Set Review,Study Block,2026-11-25,07:00,09:00,Low,False
+DLD-LAB-01,Sequential Counter Lab,University Lab,2026-11-12,15:00,16:00,High,True
+CE303-LAB-04,Python Lecture Review,University Lab,2026-10-04,07:30,08:30,High,
+DSP-LAB-01,DSP Lecture Notes,University Lab,2026-11-10,,12:00,Medium,0
+RND-FPGA-02,Drone ESC Calibration,Drone/FPGA R&D,2026-11-13,,08:30,High,True
+LCS-LAB-03,PID Controller Tuning,University Lab,2026-11-27,12.0,25:99,Low,No
+DLD-LAB-03,Verilog Mux Simulation,University Lab,2026-10-20,08:30,10:30,Medium,No
+DLD-LAB-01,Digital Logic Design Lecture,University Lab,2026-11-08,21:30,23:30,Low,0
+DLD-LAB-01,Digital Logic Design Lecture,University Lab,2026-10-05,05:00,07:00,Medium,No
+LCS-LAB-02,PID Controller Tuning,University Lab,2026-11-14,14:00,15:30,HIGH!,0
+ce303_lab4,Past Paper Practice,Study Block,2026-11-29,,07:00,Medium,
+CE303-LAB-04,Python Regex & Pandas Lab,University Lab,2026-11-01,11:30,13:30,Medium,Yes
+DLD-LAB-04,FPGA Bitstream Test,University Lab,2026-11-25,19:30,21:00,High,No
+CE303-LEC-01,Python Regex & Pandas Lab,Lecture,2026-11-13,08:00,09:30,High,False
+DLD-LAB-03,Sequential Counter Lab,University Lab,2026-11-18,15:0 PM,25:99,Critical,0
+LCS-LAB-02,Linear Control Lab Report,University Lab,2026-11-14,,07:30,HIGH!,Yes
+DLD-LEC-01,Digital Logic Design Lecture,Lecture,2026-10-15,16:30,17:30,Low,1
+DLD-LAB-02,Verilog Mux Simulation,University Lab,2026-10-19,15:00,16:00,Low,False
+CE303-LAB-01,Python Lecture Review,University Lab,2026-10-09,17:30,19:00,Critical,No
+RND-DRONE-01,AXI Stream Bus Debug,Drone/FPGA R&D,2026/13/45,14:30,16:30,Critical,True
+DSP#03,Problem Set Review,Study Block,2026-11-14,16:00,18:00,High,
+12345,Midterm Revision Sprint,Study Block,2026-10-25,11:30,12:30,Critical,True
+LCS-LAB-03,Root Locus Plotter,University Lab,2026-10-09,17:30,19:30,Critical,
+LCS-LEC-01,Linear Control Lab Report,Lecture,2026-11-26,11:30,13:00,Low,
+DLD-LAB-01,Digital Logic Design Lecture,University Lab,2026-10-09,16:00,17:30,Medium,0
+CE303-LAB-03,Python Lecture Review,University Lab,2026-11-05,15:30,17:30,Critical,
+RND-FPGA-02,FPGA UART Verilog Module,Drone/FPGA R&D,2026-11-10,,19:30,High,True
+DLD-LAB-02,FPGA Bitstream Test,University Lab,2026/13/45,09:00,11:00,Low,True
+CE303-LAB-01,Streamlit Prototype,University Lab,2026-11-06,15:30,17:00,Critical,False
+DSP-LAB-01,FFT Spectrum Analysis,University Lab,2026-11-08,8.0,25:99,High,No
+LCS-LAB-04,State-Space Lecture,University Lab,2026-11-19,,08:30,High,No
+DLD-LEC-01,Sequential Counter Lab,Lecture,2026-10-28,12:00,13:30,Medium,True
+RND-DRONE-01,AXI Stream Bus Debug,Drone/FPGA R&D,2026-10-13,07:30,08:30,Critical,True
+DSP-LAB-02,DSP Lecture Notes,University Lab,2026-11-22,,15:00,urgent??,Yes
+DLD-LAB-02,Digital Logic Design Lecture,University Lab,2026-11-08,17:30,19:30,Low,1
+EMT_lec,Midterm Revision Sprint,Study Block,2026-10-06,,07:30,High,
+CE303-LAB-03,Python Regex & Pandas Lab,University Lab,2026-10-15,06:30,07:30,Medium,Yes
+DSP-LAB-02,Z-Transform Assignment,University Lab,2026-11-15,20:30,22:00,Low,1
+LCS-LEC-01,Linear Control Lab Report,Lecture,2026-11-19,20:00,21:30,Critical,True
+EMT_lec,Weekly Backlog Clearance,Study Block,2026-10-10,,16:00,High,Yes
+LCS-LEC-01,PID Controller Tuning,Lecture,2026-11-13,18:00,20:00,High,No
+PRAYER-ANCHOR,Zuhr Prayer,Prayer,2026/13/45,12:30,13:30,Critical,1
+DLD-LEC-01,FPGA Bitstream Test,Lecture,2026-10-28,08:00,09:00,Medium,0
+DSP-LAB-02,DSP Lecture Notes,University Lab,2026-11-16,12:00,13:00,High,No
+DLD-LAB-04,Digital Logic Design Lecture,University Lab,2026-10-24,21:00,22:30,High,No
+LCS-LAB,Problem Set Review,Study Block,2026-11-09,08:30,10:00,Critical,1
+RND-DRONE-01,Flight Controller PID Test,Drone/FPGA R&D,2026-11-13,09:00,11:00,Low,0
+DLD-LEC-01,Verilog Mux Simulation,Lecture,2026-11-07,07:00,08:00,Medium,0
+PRAYER-ANCHOR,Fajr Prayer,Prayer,2026-10-02,08:00,10:00,Medium,1
+,Weekly Backlog Clearance,Study Block,2026-11-26,05:00,06:00,Critical,False
+LCS-LAB-04,PID Controller Tuning,University Lab,2026-10-04,18:0 PM,25:99,Critical,False
+LCS-LEC-01,PID Controller Tuning,Lecture,2026-10-20,11:30,13:00,Medium,No
+ce303_lab4,Past Paper Practice,Study Block,2026-10-27,10:00,11:30,Critical,False
+RND-FPGA-02,FPGA UART Verilog Module,Drone/FPGA R&D,2026-11-01,18:30,19:30,Critical,Yes
+CE303-LAB-04,Streamlit Prototype,University Lab,2026-11-19,16:00,18:00,Critical,1
+LCS-LEC-01,Root Locus Plotter,Lecture,2026-10-06,17:30,18:30,High,0
+LCS-LAB-04,Root Locus Plotter,University Lab,2026-10-06,12:00,14:00,Critical,True
+LCS-LAB-02,Linear Control Lab Report,University Lab,2026-10-08,15:00,17:00,Critical,
+DSP-LAB-01,FFT Spectrum Analysis,University Lab,2026-11-03,07:00,09:00,Critical,No
+LCS-LEC-01,State-Space Lecture,Lecture,2026-10-15,13:0 PM,25:99,Critical,Yes
+DSP-LEC-01,FFT Spectrum Analysis,Lecture,2026-11-20,06:30,08:30,Critical,0
+LCS-LAB-01,Linear Control Lab Report,University Lab,2026-10-01,6.30,25:99,Medium,1
+RND-DRONE-01,AXI Stream Bus Debug,Drone/FPGA R&D,2026/13/45,16:00,17:00,Medium,0
+RND-DRONE-01,Flight Controller PID Test,Drone/FPGA R&D,2026-11-05,18:30,20:30,Medium,1
+STUDY-GEN-01,Midterm Revision Sprint,Study Block,2026-10-12,,13:30,Medium,Yes
+PRAYER-ANCHOR,Zuhr Prayer,Prayer,2026-11-07,10.30,25:99,urgent??,0
+LCS-LAB-01,Linear Control Lab Report,University Lab,2026-10-02,15:00,16:30,Medium,Yes
+CE303-LAB-03,Streamlit Prototype,University Lab,2026/13/45,11:00,13:00,High,Yes
+EMT-LEC-02,Electrostatics Quiz Prep,Lecture,2026-10-15,18:30,20:00,High,1
+LCS-LAB-01,Linear Control Lab Report,University Lab,2026-10-29,19:00,20:00,Medium,True
+EMT-LEC-02,Wave Propagation Lecture,Lecture,2026-10-04,11:00,12:30,High,0
+DSP-LAB-02,FFT Spectrum Analysis,University Lab,2026-10-26,06:00,07:00,Critical,False
+DLD LAB 02,Problem Set Review,Study Block,2026-10-20,21:30,23:30,HIGH!,0
+EMT-LEC-02,Wave Propagation Lecture,Lecture,2026-11-19,,10:00,Medium,No
+CE303-LAB-04,Python Regex & Pandas Lab,University Lab,2026-11-17,21:30,23:30,High,Yes
+STUDY-GEN-01,Weekly Backlog Clearance,Study Block,2026/13/45,09:30,11:00,High,No
+CE303-LEC-01,NumPy Analytics Script,Lecture,2026-11-06,17:30,19:00,Medium,
+EMT_lec,Past Paper Practice,Study Block,2026-10-30,20:00,22:00,Medium,False
+LCS-LAB-03,Root Locus Plotter,University Lab,2026-10-06,17:00,18:30,Low,No
+LCS-LAB-04,Root Locus Plotter,University Lab,2026-10-28,19:00,20:30,Medium,0
+12345,Problem Set Review,Study Block,2026-11-04,,13:30,Low,False
+DSP-LAB-01,DSP Lecture Notes,University Lab,2026-10-06,17:30,19:30,Medium,0
+DLD-LAB-02,Verilog Mux Simulation,University Lab,2026-10-10,19:00,20:00,High,False
+LCS-LAB-03,Linear Control Lab Report,University Lab,2026-10-04,,21:30,High,1
+DLD-LAB-02,FPGA Bitstream Test,University Lab,2026-11-24,08:00,10:00,Critical,True
+DSP-LAB-01,DSP Lecture Notes,University Lab,2026-10-08,17:30,18:30,High,False
+DSP-LAB-02,DSP Lecture Notes,University Lab,2026-10-26,11:00,13:00,,
+LCS-LEC-01,PID Controller Tuning,Lecture,2026-10-18,07:00,08:00,Low,No
+DSP-LAB-03,FFT Spectrum Analysis,University Lab,2026-10-03,06:00,08:00,Critical,
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-11-30,,14:00,High,No
+RND-DRONE-01,Drone ESC Calibration,Drone/FPGA R&D,2026-10-03,20:00,22:00,Critical,True
+LCS-LAB-04,State-Space Lecture,University Lab,2026-11-11,14:30,16:00,High,
+DLD LAB 02,Problem Set Review,Study Block,2026-10-10,08:00,10:00,High,
+CE303-LEC-01,Python Regex & Pandas Lab,Lecture,2026-11-27,06:00,07:00,Critical,Yes
+ce303_lab4,Midterm Revision Sprint,Study Block,2026-10-29,10:00,11:30,High,False
+DLD-LAB-04,FPGA Bitstream Test,University Lab,2026-11-04,06:00,08:00,Critical,Yes
+EMT-LEC-02,Maxwell Equations Problem Set,Lecture,2026-10-01,10:30,12:00,Medium,True
+DLD-LAB-01,Verilog Mux Simulation,University Lab,2026-10-26,15:30,16:30,Medium,1
+CE303-LAB-03,Python Lecture Review,University Lab,2026-10-06,10:30,12:00,High,True
+EMT-LEC-01,Electrostatics Quiz Prep,Lecture,2026-11-15,20:00,21:30,Low,0
+DSP-LEC-01,FFT Spectrum Analysis,Lecture,2026-11-08,13:00,14:00,Low,0
+LCS-LAB-04,State-Space Lecture,University Lab,2026-11-30,06:30,07:30,Critical,No
+CE303-LAB-03,NumPy Analytics Script,University Lab,2026-10-02,15:00,16:00,High,True
+CE303-LEC-01,Python Lecture Review,Lecture,2026-10-28,10:00,11:30,Low,False
+LCS-LAB-01,Root Locus Plotter,University Lab,2026-10-24,15:00,17:00,Low,
+DSP-LAB-02,DSP Lecture Notes,University Lab,2026-10-02,17:30,18:30,Medium,1
+CE303-LEC-01,Python Lecture Review,Lecture,2026-11-02,21:00,22:00,,True
+DSP-LAB-02,FFT Spectrum Analysis,University Lab,2026-11-02,,19:00,High,1
+CE303-LAB-01,Streamlit Prototype,University Lab,2026-11-16,20:00,21:30,Critical,Yes
+LCS-LAB-02,State-Space Lecture,University Lab,2026-11-03,14:30,15:30,Low,
+,Midterm Revision Sprint,Study Block,2026-10-20,20:30,22:30,Low,True
+PRAYER-ANCHOR,Asr Prayer,Prayer,2026-11-22,21:00,23:00,Critical,1
+DLD-LAB-03,Verilog Mux Simulation,University Lab,2026-10-23,14:30,16:30,Low,True
